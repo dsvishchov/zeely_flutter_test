@@ -1,0 +1,38 @@
+name: zeely_flutter_test
+description: Flutter test app for Zeely
+publish_to: none
+version: 0.0.1+1
+
+environment:
+  sdk: 3.10.8
+  flutter: 3.38.9
+
+dependencies:
+  equatable: ^2.0.8
+  get: ^4.6.6
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.4
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/svg/
+    - assets/images/png/
+    - assets/data/avatars/
+    - assets/data/avatars/thumbnails/
+
+  fonts:
+    - family: Italian Plate No2 Expanded
+      fonts:
+        - asset: assets/fonts/italian_plate_no2_expanded/italian_plate_no2_expanded_regular.ttf
+        - asset: assets/fonts/italian_plate_no2_expanded/italian_plate_no2_expanded_demibold.ttf
+          weight: 600
+        - asset: assets/fonts/italian_plate_no2_expanded/italian_plate_no2_expanded_bold.ttf
+          weight: 700

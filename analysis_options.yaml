@@ -1,0 +1,15 @@
+linter:
+  rules:
+    avoid_print: true
+    directives_ordering: true
+    prefer_const_constructors: true
+    prefer_relative_imports: true
+    prefer_single_quotes: true
+    require_trailing_commas: true
+    unnecessary_underscores: true
+
+analyzer:
+  errors:
+    todo: ignore
+  exclude:
+    - /**.g.dart

@@ -1,0 +1,492 @@
+[
+  {
+    "name": "Sylvester",
+    "age": 24,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "sylvester_24.webp"
+  },
+  {
+    "name": "Milo",
+    "age": 30,
+    "gender": "male",
+    "pose": "sitting",
+    "fileName": "milo_30.webp"
+  },
+  {
+    "name": "Zay",
+    "age": 18,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "zay_18.webp"
+  },
+  {
+    "name": "Harold",
+    "age": 78,
+    "gender": "male",
+    "pose": "sitting",
+    "fileName": "harold_78.webp"
+  },
+  {
+    "name": "Ines",
+    "age": 26,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "ines_26.webp"
+  },
+  {
+    "name": "Annie",
+    "age": 25,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "annie_25.webp"
+  },
+  {
+    "name": "Max",
+    "age": 19,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "max_19.webp"
+  },
+  {
+    "name": "Gabrielle",
+    "age": 26,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "gabrielle_26.webp"
+  },
+  {
+    "name": "Donald",
+    "age": 50,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "donald_50.webp"
+  },
+  {
+    "name": "Lana",
+    "age": 23,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "lana_23.webp"
+  },
+  {
+    "name": "James",
+    "age": 56,
+    "gender": "male",
+    "pose": "sitting",
+    "fileName": "james_56.webp"
+  },
+  {
+    "name": "Catherine",
+    "age": 36,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "catherine_36.webp"
+  },
+  {
+    "name": "Samantha",
+    "age": 33,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "samantha_33.webp"
+  },
+  {
+    "name": "Malik",
+    "age": 34,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "malik_34.webp"
+  },
+  {
+    "name": "Simone",
+    "age": 32,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "simone_32.webp"
+  },
+  {
+    "name": "Amber",
+    "age": 35,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "amber_35.webp"
+  },
+  {
+    "name": "Chelsea",
+    "age": 35,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "chelsea_35.webp"
+  },
+  {
+    "name": "Helen",
+    "age": 60,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "helen_60.webp"
+  },
+  {
+    "name": "Grace",
+    "age": 27,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "grace_27.webp"
+  },
+  {
+    "name": "Lily",
+    "age": 18,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "lily_18.webp"
+  },
+  {
+    "name": "Tim",
+    "age": 34,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "tim_34.webp"
+  },
+  {
+    "name": "Layla",
+    "age": 29,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "layla_29.webp"
+  },
+  {
+    "name": "Jack",
+    "age": 34,
+    "gender": "male",
+    "pose": "sitting",
+    "fileName": "jack_34.webp"
+  },
+  {
+    "name": "Eric",
+    "age": 28,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "eric_28.webp"
+  },
+  {
+    "name": "Kayla",
+    "age": 22,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "kayla_22.webp"
+  },
+  {
+    "name": "Fynn",
+    "age": 31,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "fynn_31.webp"
+  },
+  {
+    "name": "Leslie",
+    "age": 34,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "leslie_34.webp"
+  },
+  {
+    "name": "Natalie",
+    "age": 28,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "natalie_28.webp"
+  },
+  {
+    "name": "Ava",
+    "age": 19,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "ava_19.webp"
+  },
+  {
+    "name": "Simone",
+    "age": 32,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "simone_32.png"
+  },
+  {
+    "name": "Marcus",
+    "age": 34,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "marcus_34.webp"
+  },
+  {
+    "name": "Brina",
+    "age": 78,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "brina_78.webp"
+  },
+  {
+    "name": "Lana",
+    "age": 23,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "lana_23.png"
+  },
+  {
+    "name": "Malcolm",
+    "age": 41,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "malcolm_41.webp"
+  },
+  {
+    "name": "Melanie",
+    "age": 53,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "melanie_53.webp"
+  },
+  {
+    "name": "Matthew",
+    "age": 56,
+    "gender": "male",
+    "pose": "sitting",
+    "fileName": "matthew_56.webp"
+  },
+  {
+    "name": "Linda",
+    "age": 33,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "linda_33.webp"
+  },
+  {
+    "name": "Chris",
+    "age": 41,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "chris_41.webp"
+  },
+  {
+    "name": "Matthew",
+    "age": 58,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "matthew_58.webp"
+  },
+  {
+    "name": "Barbara",
+    "age": 62,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "barbara_62.webp"
+  },
+  {
+    "name": "Aria",
+    "age": 36,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "aria_36.webp"
+  },
+  {
+    "name": "Sierra",
+    "age": 27,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "sierra_27.webp"
+  },
+  {
+    "name": "Meredyth",
+    "age": 29,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "meredyth_29.webp"
+  },
+  {
+    "name": "Julia",
+    "age": 31,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "julia_31.webp"
+  },
+  {
+    "name": "Tyler",
+    "age": 31,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "tyler_31.webp"
+  },
+  {
+    "name": "Riley",
+    "age": 25,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "riley_25.webp"
+  },
+  {
+    "name": "Isabella",
+    "age": 48,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "isabella_48.webp"
+  },
+  {
+    "name": "Lauren",
+    "age": 25,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "lauren_25.webp"
+  },
+  {
+    "name": "Alice",
+    "age": 28,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "alice_28.webp"
+  },
+  {
+    "name": "Ian",
+    "age": 25,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "ian_25.webp"
+  },
+  {
+    "name": "Monica",
+    "age": 40,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "monica_40.webp"
+  },
+  {
+    "name": "Duncan",
+    "age": 26,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "duncan_26.webp"
+  },
+  {
+    "name": "Amber",
+    "age": 35,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "amber_35.png"
+  },
+  {
+    "name": "Buck",
+    "age": 65,
+    "gender": "male",
+    "pose": "sitting",
+    "fileName": "buck_65.webp"
+  },
+  {
+    "name": "Kira",
+    "age": 23,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "kira_23.webp"
+  },
+  {
+    "name": "Jordan",
+    "age": 31,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "jordan_31.webp"
+  },
+  {
+    "name": "Kimberly",
+    "age": 27,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "kimberly_27.webp"
+  },
+  {
+    "name": "Camila",
+    "age": 28,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "camila_28.webp"
+  },
+  {
+    "name": "Peter",
+    "age": 24,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "peter_24.webp"
+  },
+  {
+    "name": "Holly",
+    "age": 73,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "holly_73.webp"
+  },
+  {
+    "name": "Larry",
+    "age": 71,
+    "gender": "male",
+    "pose": "sitting",
+    "fileName": "larry_71.webp"
+  },
+  {
+    "name": "Charles",
+    "age": 67,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "charles_67.webp"
+  },
+  {
+    "name": "Asya",
+    "age": 23,
+    "gender": "female",
+    "pose": "sitting",
+    "fileName": "asya_23.webp"
+  },
+  {
+    "name": "Sofia",
+    "age": 30,
+    "gender": "female",
+    "pose": "standing",
+    "fileName": "sofia_30.webp"
+  },
+  {
+    "name": "Romeo",
+    "age": 48,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "romeo_48.webp"
+  },
+  {
+    "name": "Tony",
+    "age": 33,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "tony_33.webp"
+  },
+  {
+    "name": "Dev",
+    "age": 29,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "dev_29.webp"
+  },
+  {
+    "name": "Joseph",
+    "age": 41,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "joseph_41.webp"
+  },
+  {
+    "name": "Tim",
+    "age": 34,
+    "gender": "male",
+    "pose": "standing",
+    "fileName": "tim_34.png"
+  },
+  {
+    "name": "Jason",
+    "age": 35,
+    "gender": "male",
+    "pose": "sitting",
+    "fileName": "jason_35.webp"
+  }
+]
